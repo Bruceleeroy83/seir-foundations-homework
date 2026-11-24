@@ -66,3 +66,42 @@ My biggest task is work: helping customers and doing deliveries, such as making 
 | [jira_story.jpg](screenshots/jira_story.jpg) | Story SSB-2: Parent, description, Story point estimate |
 | [jira_task.jpg](screenshots/jira_task.jpg) | Task SSB-20: Parent, description, Story point estimate |
 | [jira_backlog.jpg](screenshots/jira_backlog.jpg) | Backlog with all items and points (78 total) |
+
+---
+
+# Week 6: Jira + Slack incident integration (`incident.py`)
+
+**Server:** EC2 t3.micro launched from my `bank-with-jira` AMI · **Jira project:** BAI · **Slack channel:** #balerica-alerts
+**Saved as:** private AMI `bank-with-incident-1123`, then the instance was terminated.
+
+When something breaks, `report_incident()` creates the **Jira ticket first**, then sends a **Slack alert with the Jira link**. It remembers each incident ID in `data/incident_state.db`, so the same incident never makes a duplicate ticket.
+
+## Results
+
+| Test | Command | Result |
+|---|---|---|
+| Theo's built-in test | `python3 incident.py --test` | **BAI-28** created, `slack_status: sent` |
+| Run it twice | `python3 my_first_incident.py` ×2 | 1st: **BAI-29** created (`True`, `sent`) · 2nd: same BAI-29 (`False`, `already_sent`) |
+| ⭐ GTA 6 incidents | `python3 gta6_incidents.py --send` | **BAI-30 to BAI-33** created, all `sent` |
+
+## ⭐ Advanced: GTA 6 themed incidents ([gta6_incidents.py](gta6_incidents.py))
+
+| ID | Severity | Incident | Jira |
+|---|---|---|---|
+| GTA6-BT-001 | CRITICAL | Vice City branch vault opened after hours: possible bank heist in progress | BAI-30 |
+| GTA6-BT-002 | ERROR | Leonida ATM network down: 40 ATMs not responding | BAI-31 |
+| GTA6-BT-003 | WARNING | Suspicious wire transfers: 12 large payments to the same offshore account in 10 minutes | BAI-32 |
+| GTA6-BT-004 | INFO | Getaway car spotted in the bank parking lot: security team notified | BAI-33 |
+
+`--dry-run` prints the plan and sends nothing; `--send` makes the real tickets and alerts.
+
+## Screenshots
+
+| File | Shows |
+|---|---|
+| [incident_test.png](screenshots/incident_test.png) | ID line (user, time, instance ID) + `incident.py --test` → BAI-28 sent |
+| [incident_slack_alert.png](screenshots/incident_slack_alert.png) | Slack alert with the clickable BAI-28 Jira link |
+| [incident_run_twice.png](screenshots/incident_run_twice.png) | Same incident ID twice: created, then reused (no duplicate) |
+| [gta6_terminal.png](screenshots/gta6_terminal.png) | GTA 6 dry run + send → BAI-30 to BAI-33 |
+| [gta6_slack_1.png](screenshots/gta6_slack_1.png) | Slack: BAI-29 alert + first GTA 6 alerts |
+| [gta6_slack_2.png](screenshots/gta6_slack_2.png) | Slack: all 4 GTA 6 alerts with Jira links |
