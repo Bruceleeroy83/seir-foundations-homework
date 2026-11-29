@@ -61,3 +61,7 @@ __pycache__
 
 # local drafts
 module1/lab0.5_basics_contd/bam_index.html
+
+# secrets / VPC state files (never commit)
+.env
+*-network.env

@@ -1,0 +1,45 @@
+# Lesson 4: VPC, "Draw the Map Before You Build the City" (Week 7)
+
+**VPC CIDR:** `10.183.0.0/16` · **Region:** us-east-1 (us-east-1a, us-east-1b, us-east-1c)
+**Design:** [network_architecture_BenTucker.txt](network_architecture_BenTucker.txt)
+
+## EC2 lab: one server in each public subnet
+
+Built in the console ("VPC and more": 3 AZs, 3 public + 6 private subnets, NAT = None, DNS hostnames on). Each server ran Amazon Linux 2023 (t3.micro) with `seir_ec2_userdata.sh` as User data, auto-assign public IP **enabled**, and a security group in my VPC allowing HTTP 80 and SSH 22 from **My IP** only.
+
+| Date | Time zone | AZ | Public subnet | Private IPv4 | VPC ID | Instance ID | Public IPv4 DNS | Screenshot | Terminated |
+|---|---|---|---|---|---|---|---|---|---|
+| 2026-11-28 | MST (America/Denver) | us-east-1a | 10.183.1.0/24 | 10.183.1.15 | vpc-04286abde095d9cc3 | i-081bfaa1b0cf0ef5a | ec2-32-202-208-35.compute-1.amazonaws.com | [public_subnet_a.jpg](screenshots/public_subnet_a.jpg) | ✅ 2026-11-28 11:10 MST |
+| 2026-11-28 | MST (America/Denver) | us-east-1b | 10.183.2.0/24 | 10.183.2.195 | vpc-04286abde095d9cc3 | i-06ee56af28849aef5 | ec2-52-70-134-143.compute-1.amazonaws.com | [public_subnet_b.jpg](screenshots/public_subnet_b.jpg) | ✅ 2026-11-28 11:10 MST |
+| 2026-11-28 | MST (America/Denver) | us-east-1c | 10.183.3.0/24 | 10.183.3.48 | vpc-04286abde095d9cc3 | i-051c373aef84612ce | ec2-54-159-49-31.compute-1.amazonaws.com | [public_subnet_c.jpg](screenshots/public_subnet_c.jpg) | ✅ 2026-11-28 11:10 MST |
+
+All three private IPs sit inside the matching public subnet of my design, and all three pages show the same VPC ID.
+
+## Cleanup
+
+| Check | Result |
+|---|---|
+| All 3 instances terminated | ✅ |
+| Unattached EBS volumes | 0 ✅ |
+| Elastic IPs | 0 ✅ |
+| NAT gateways | 0 ✅ |
+| VPC `balerica-vpc` deleted | ✅ (only my default VPC remains) |
+
+## Evidence checklist
+
+| Item | File | Done |
+|---|---|---|
+| Network architecture | `network_architecture_BenTucker.txt` | ✅ Yes |
+| EC2 in public subnet A / B / C | `screenshots/public_subnet_a/b/c.jpg` | ✅ Yes |
+| Notes on subnet placement | `lesson4_notes.md` | ✅ Yes |
+| Maarek Section 27 quiz | `screenshots/Maarek_Section27_quiz.jpg` | ⬜ |
+| Cisco Binary Game | [binary_game_high_score.jpg](screenshots/binary_game_high_score.jpg) | ✅ Yes (high score: **1,750**, level 2) |
+| Subnetting practice (20) | [subnetting_practice_BenTucker.txt](subnetting_practice_BenTucker.txt) | ✅ Yes (first-try score: **14/20** · longest: Q18–Q20) |
+
+**Hardest part of the design:** The hardest part was picking the numbers for my subnets. It was hard to keep track of all 9 subnets, to remember which number meant which tier, and to find every 20 to change to 183. I used a trick: the tens digit of the third number is the tier, and the ones digit is the AZ.
+
+## Extra credit (BAM)
+
+| BAM | Evidence |
+|---|---|
+| 7.4: all 9 subnets in the Resource map, then everything deleted | [BAM_7.4.jpg](screenshots/BAM_7.4.jpg) |

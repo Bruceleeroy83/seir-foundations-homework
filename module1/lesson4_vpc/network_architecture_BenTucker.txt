@@ -1,0 +1,32 @@
+NETWORK ARCHITECTURE — Ben Tucker
+Designed for region: us-east-1
+Availability Zones:  us-east-1a, us-east-1b, us-east-1c
+
+VPC
+  Name:        balerica-vpc
+  CIDR:        10.183.0.0/16
+
+Public Subnet
+A: 10.183.1.0/24
+B: 10.183.2.0/24
+C: 10.183.3.0/24
+
+
+Private Subnet 1
+A: 10.183.11.0/24
+B: 10.183.12.0/24
+C: 10.183.13.0/24
+
+Private Subnet 2
+A: 10.183.21.0/24
+B: 10.183.22.0/24
+C: 10.183.23.0/24
+
+
+WHY I DESIGNED IT THIS WAY
+(at least 5 sentences, in my own words)
+1. My VPC is 10.183.0.0/16. The /16 means the first 16 bits (10.183) are locked, which gives my VPC 65,536 addresses to use.
+2. Each subnet is a /24, which means each one has 256 addresses, and the third number tells you which subnet it is.
+3. AWS reserves 5 addresses in every subnet (the network address, the router, DNS, one for the future, and the last one), so each /24 has 251 usable addresses.
+4. To find the tier, I look at the tens digit of the third number: 0 means public, 1 means app (Private 1), and 2 means database (Private 2). For example, 10.183.12.50 is in Private 1.
+5. To find the AZ, I look at the ones digit: 1 means AZ a, 2 means AZ b, and 3 means AZ c. So 10.183.12.50 is in AZ b.
