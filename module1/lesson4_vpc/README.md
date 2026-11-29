@@ -27,16 +27,24 @@ All three private IPs sit inside the matching public subnet of my design, and al
 
 ## Evidence checklist
 
-| Item | File | Done |
-|---|---|---|
-| Network architecture | `network_architecture_BenTucker.txt` | ✅ Yes |
-| EC2 in public subnet A / B / C | `screenshots/public_subnet_a/b/c.jpg` | ✅ Yes |
-| Notes on subnet placement | `lesson4_notes.md` | ✅ Yes |
-| Maarek Section 27 quiz | `screenshots/Maarek_Section27_quiz.jpg` | ⬜ |
-| Cisco Binary Game | [binary_game_high_score.jpg](screenshots/binary_game_high_score.jpg) | ✅ Yes (high score: **1,750**, level 2) |
-| Subnetting practice (20) | [subnetting_practice_BenTucker.txt](subnetting_practice_BenTucker.txt) | ✅ Yes (first-try score: **14/20** · longest: Q18–Q20) |
+| Item | File | Done? |
+|------|------|-------|
+| Bahga section 2.6 | — | ⬜ No |
+| `RFC_1918_Explanation.md` | — | ⬜ No |
+| Maarek SAA Section 27 | `screenshots/Maarek_Section27_quiz.jpg` | ⬜ No |
+| Subnet Mask - Explained video | — | ⬜ No |
+| Professor Messer Network+ 1.6 and 1.7 | — | ⬜ No |
+| Network architecture | [network_architecture_BenTucker.txt](network_architecture_BenTucker.txt) | ✅ Yes |
+| Class EC2 lab in my VPC: port 80, one per public subnet | [public_subnet_a.jpg](screenshots/public_subnet_a.jpg), [public_subnet_b.jpg](screenshots/public_subnet_b.jpg), [public_subnet_c.jpg](screenshots/public_subnet_c.jpg) | ✅ Yes |
+| EC2 instance table (Section 5.4) | in this README (above) | ✅ Yes |
+| Notes: how I put each EC2 in a different subnet | [lesson4_notes.md](lesson4_notes.md) | ✅ Yes |
+| Cisco Binary Game | [binary_game_high_score.jpg](screenshots/binary_game_high_score.jpg) | ✅ Yes |
+| Subnetting practice (20 questions) | [subnetting_practice_BenTucker.txt](subnetting_practice_BenTucker.txt) | ✅ Yes |
 
-**Hardest part of the design:** The hardest part was picking the numbers for my subnets. It was hard to keep track of all 9 subnets, to remember which number meant which tier, and to find every 20 to change to 183. I used a trick: the tens digit of the third number is the tier, and the ones digit is the AZ.
+- **My binary game high score:** 1,750 (level 2)
+- **Subnetting practice: how many I got right on the first try (out of 20), and the one that took me longest:** 14/20. The longest were Q18, Q19 and Q20, because they had so many steps and so much work to get to the right answer.
+- **My VPC CIDR and region:** `10.183.0.0/16` in `us-east-1`
+- **The hardest part of the design, in 2–3 sentences:** The hardest part was picking the numbers for my subnets. It was hard to keep track of all 9 subnets, to remember which number meant which tier, and to find every 20 to change to 183. I used a trick: the tens digit of the third number is the tier, and the ones digit is the AZ.
 
 ## Extra credit (BAM)
 
