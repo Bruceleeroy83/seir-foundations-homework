@@ -30,9 +30,9 @@ All three private IPs sit inside the matching public subnet of my design, and al
 | Item | File | Done? |
 |------|------|-------|
 | Bahga section 2.6 | — | ⬜ No |
-| `RFC_1918_Explanation.md` | — | ⬜ No |
-| Maarek SAA Section 27 | `screenshots/Maarek_Section27_quiz.jpg` | ⬜ No |
-| Subnet Mask - Explained video | — | ⬜ No |
+| `RFC_1918_Explanation.md` | [Theo's page](https://github.com/BalericaAI/SEIR-Foundations/blob/main/module1/lesson4_vpc/RFC_1918_Explanation.md) | ✅ Yes |
+| Maarek SAA Section 27 | `screenshots/Maarek_Section27_quiz.jpg` (23/23) | ✅ Yes |
+| Subnet Mask - Explained video | [youtu.be/s_Ntt6eTn94](https://youtu.be/s_Ntt6eTn94) | ✅ Yes |
 | Professor Messer Network+ 1.6 and 1.7 | — | ⬜ No |
 | Network architecture | [network_architecture_BenTucker.txt](network_architecture_BenTucker.txt) | ✅ Yes |
 | Class EC2 lab in my VPC: port 80, one per public subnet | [public_subnet_a.jpg](screenshots/public_subnet_a.jpg), [public_subnet_b.jpg](screenshots/public_subnet_b.jpg), [public_subnet_c.jpg](screenshots/public_subnet_c.jpg) | ✅ Yes |
