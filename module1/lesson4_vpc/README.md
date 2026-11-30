@@ -7,11 +7,11 @@
 
 Built in the console ("VPC and more": 3 AZs, 3 public + 6 private subnets, NAT = None, DNS hostnames on). Each server ran Amazon Linux 2023 (t3.micro) with `seir_ec2_userdata.sh` as User data, auto-assign public IP **enabled**, and a security group in my VPC allowing HTTP 80 and SSH 22 from **My IP** only.
 
-| Date | Time zone | AZ | Public subnet | Private IPv4 | VPC ID | Instance ID | Public IPv4 DNS | Screenshot | Terminated |
-|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-28 | MST (America/Denver) | us-east-1a | 10.183.1.0/24 | 10.183.1.15 | vpc-04286abde095d9cc3 | i-081bfaa1b0cf0ef5a | ec2-32-202-208-35.compute-1.amazonaws.com | [public_subnet_a.jpg](screenshots/public_subnet_a.jpg) | ✅ 2026-11-28 11:10 MST |
-| 2026-11-28 | MST (America/Denver) | us-east-1b | 10.183.2.0/24 | 10.183.2.195 | vpc-04286abde095d9cc3 | i-06ee56af28849aef5 | ec2-52-70-134-143.compute-1.amazonaws.com | [public_subnet_b.jpg](screenshots/public_subnet_b.jpg) | ✅ 2026-11-28 11:10 MST |
-| 2026-11-28 | MST (America/Denver) | us-east-1c | 10.183.3.0/24 | 10.183.3.48 | vpc-04286abde095d9cc3 | i-051c373aef84612ce | ec2-54-159-49-31.compute-1.amazonaws.com | [public_subnet_c.jpg](screenshots/public_subnet_c.jpg) | ✅ 2026-11-28 11:10 MST |
+| Instance | Date (local) | Time zone | AZ | Public subnet (from my design) | Private IPv4 | VPC ID | Instance ID | Public IPv4 DNS | Screenshot | Terminated? |
+|---|---|---|---|---|---|---|---|---|---|---|
+| A | 2026-11-28 | America/Denver | us-east-1a | 10.183.1.0/24 | 10.183.1.15 | vpc-04286abde095d9cc3 | i-081bfaa1b0cf0ef5a | ec2-32-202-208-35.compute-1.amazonaws.com | [public_subnet_a.jpg](screenshots/public_subnet_a.jpg) | ✅ 2026-11-28 11:10 MST |
+| B | 2026-11-28 | America/Denver | us-east-1b | 10.183.2.0/24 | 10.183.2.195 | vpc-04286abde095d9cc3 | i-06ee56af28849aef5 | ec2-52-70-134-143.compute-1.amazonaws.com | [public_subnet_b.jpg](screenshots/public_subnet_b.jpg) | ✅ 2026-11-28 11:10 MST |
+| C | 2026-11-28 | America/Denver | us-east-1c | 10.183.3.0/24 | 10.183.3.48 | vpc-04286abde095d9cc3 | i-051c373aef84612ce | ec2-54-159-49-31.compute-1.amazonaws.com | [public_subnet_c.jpg](screenshots/public_subnet_c.jpg) | ✅ 2026-11-28 11:10 MST |
 
 All three private IPs sit inside the matching public subnet of my design, and all three pages show the same VPC ID.
 
@@ -33,7 +33,7 @@ All three private IPs sit inside the matching public subnet of my design, and al
 | `RFC_1918_Explanation.md` | [Theo's page](https://github.com/BalericaAI/SEIR-Foundations/blob/main/module1/lesson4_vpc/RFC_1918_Explanation.md) | ✅ Yes |
 | Maarek SAA Section 27 | `screenshots/Maarek_Section27_quiz.jpg` (23/23) | ✅ Yes |
 | Subnet Mask - Explained video | [youtu.be/s_Ntt6eTn94](https://youtu.be/s_Ntt6eTn94) | ✅ Yes |
-| Professor Messer Network+ 1.6 and 1.7 | — | ⬜ No |
+| Professor Messer Network+ 1.6 and 1.7 | [playlist](https://youtube.com/playlist?list=PLG49S3nxzAnl_tQe3kvnmeMid0mjF8Le8) | ⬜ No |
 | Network architecture | [network_architecture_BenTucker.txt](network_architecture_BenTucker.txt) | ✅ Yes |
 | Class EC2 lab in my VPC: port 80, one per public subnet | [public_subnet_a.jpg](screenshots/public_subnet_a.jpg), [public_subnet_b.jpg](screenshots/public_subnet_b.jpg), [public_subnet_c.jpg](screenshots/public_subnet_c.jpg) | ✅ Yes |
 | EC2 instance table (Section 5.4) | in this README (above) | ✅ Yes |
@@ -48,6 +48,6 @@ All three private IPs sit inside the matching public subnet of my design, and al
 
 ## Extra credit (BAM)
 
-| BAM | Evidence |
-|---|---|
-| 7.4: all 9 subnets in the Resource map, then everything deleted | [BAM_7.4.jpg](screenshots/BAM_7.4.jpg) |
+| Item | Requirement | Screenshot | Done? |
+|------|-------------|------------|-------|
+| BAM_7.4 | Private tiers added to my Section 5 VPC; Resource map shows all 9 subnets; deleted afterwards | [BAM_7.4.jpg](screenshots/BAM_7.4.jpg) | ✅ Yes |
