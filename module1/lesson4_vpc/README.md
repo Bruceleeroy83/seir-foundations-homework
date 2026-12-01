@@ -29,7 +29,7 @@ All three private IPs sit inside the matching public subnet of my design, and al
 
 | Item | File | Done? |
 |------|------|-------|
-| Bahga section 2.6 | — | ⬜ No |
+| Bahga section 2.6 | book pages 90–103 (Amazon VPC) | ✅ Yes |
 | `RFC_1918_Explanation.md` | [Theo's page](https://github.com/BalericaAI/SEIR-Foundations/blob/main/module1/lesson4_vpc/RFC_1918_Explanation.md) | ✅ Yes |
 | Maarek SAA Section 27 | `screenshots/Maarek_Section27_quiz.jpg` (23/23) | ✅ Yes |
 | Subnet Mask - Explained video | [youtu.be/s_Ntt6eTn94](https://youtu.be/s_Ntt6eTn94) | ✅ Yes |
