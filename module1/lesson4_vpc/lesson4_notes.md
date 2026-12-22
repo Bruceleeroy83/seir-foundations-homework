@@ -47,9 +47,9 @@
 ## BAM_7.3: Change request
 
 - **My CR:** SNB-19 (`CR: Build us-east-1 VPC 10.183.0.0/16`), label `change-request`, **blocks SNB-5**
-- **Reviewer:** Richie
-- **Richie's question and my answer:** *(after the review)*
-- **The CR I reviewed:** *(Richie's CR key, and the question I asked)*
+- **Reviewer:** T. Hasan Johnson (approved 12/22/2026)
+- **His question and my answer:** He asked how EC2 instances in my private subnets would get updates without a NAT gateway. I said that right now they can't, and I left it out on purpose to keep lab costs down. If they needed updates, I'd add a NAT gateway in a public subnet and a 0.0.0.0/0 route to it in the private route tables.
+- **The CR I reviewed:** Not done yet.
 
 ## BAM_7.6: Plan as code (vpc_to_jira.py)
 

@@ -48,7 +48,7 @@ Region: **eu-west-1** (Ireland) · Time zone: **America/Denver** · Account numb
 | Maarek SAA — Section 13 (Advanced Amazon S3) quiz completed | `screenshots/Maarek_Section13_quiz.jpg` | Yes (9/9) |
 | Udemy — Terraform certification course, Sections 3–4 | `screenshots/Udemy_TFCert_Sections3-4.jpg` | Yes (Section 3: 10/10, Section 4: 13/13) |
 | Udemy — AWS Terraform course, Section 2 (videos 10–16) and Section 3 | `screenshots/Udemy_AWSTF_Sections2-3.jpg` | Yes |
-| Week 7 — everything, including BAM_7.1–7.7 | `../lesson4_vpc/` (every file in Section 3) | No (only BAM_7.3 still open, waiting for my reviewer) |
+| Week 7 — everything, including BAM_7.1–7.7 | `../lesson4_vpc/` (every file in Section 3) | No (only BAM_7.3 still open: approved 12/22, computer screenshot and my review of his CR pending) |
 | Terraform prerequisite check — every check passing | `screenshots/tf_prereq_check.jpg` | Yes |
 | Terraform build — apply, state list, state show | `screenshots/tf_apply.jpg` | Yes |
 | VPC `app1` in the console, `eu-west-1` | `screenshots/tf_vpc_console.jpg` | Yes |
@@ -68,7 +68,7 @@ Region: **eu-west-1** (Ireland) · Time zone: **America/Denver** · Account numb
 | Notes: My own VPC (BAM_8.1) | `lesson4a_notes.md` | Yes |
 
 - **Link to my Week 7 folder on GitHub:** https://github.com/Bruceleeroy83/seir-foundations-homework/tree/main/module1/lesson4_vpc
-- **Week 7 and Week 8 items I finished this week:** BAM_7.1 (`check_my_vpc.py`, PLAN OK) · BAM_7.2 (Jira space, 18 tickets, 23 points) · BAM_7.6 (`vpc_to_jira.py`, SEIR-1 + 14 tasks) · BAM_7.7 (runbook Steps 0–3) · BAM_7.5 (teardown ticket SNB-20, Done). Still open: BAM_7.3 (waiting for my reviewer).
+- **Week 7 and Week 8 items I finished this week:** BAM_7.1 (`check_my_vpc.py`, PLAN OK) · BAM_7.2 (Jira space, 18 tickets, 23 points) · BAM_7.6 (`vpc_to_jira.py`, SEIR-1 + 14 tasks) · BAM_7.7 (runbook Steps 0–3) · BAM_7.5 (teardown ticket SNB-20, Done). Still open: BAM_7.3 (approved 12/22 by T. Hasan Johnson; computer screenshot and my review of his CR pending).
 - **My change control ticket key (BAM_9.4, extra credit):** Not done.
 - **Did the prerequisite script pass on the first try? If not, what did you fix?** All 6 checks passed, but the first picture didn't have `whoami && date`, so I ran it again with `whoami && date` and took a new picture.
 - **My class VPC ID (`app1`) from Terraform:** vpc-051d981f01d04ad06
