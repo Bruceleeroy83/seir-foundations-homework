@@ -65,3 +65,10 @@ module1/lab0.5_basics_contd/bam_index.html
 # secrets / VPC state files (never commit)
 .env
 *-network.env
+
+# Terraform plan files (never commit)
+*.plan
+*.tfplan
+
+# BAM_7.6 receipt: only ticket keys, safe to commit (Theo)
+!module1/lesson4_vpc/vpc-jira-import.json

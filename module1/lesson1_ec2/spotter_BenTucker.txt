@@ -1,0 +1,26 @@
+Spotter File - Lesson 1 - Ben Tucker
+====================================
+
+
+PART 1 - MY SPOTTER: Richie Bias
+5 things my spotter learned:
+1. (waiting for Rich)
+2.
+3.
+4.
+5.
+
+
+PART 2 - THE PERSON I SPOT FOR: Richie Bias
+5 things I learned and shared with him:
+1. Check the prompt before typing. Most of my mistakes were sending
+   commands to the wrong place: "➜" is my Mac, "[ec2-user@...]$" is
+   the server.
+2. 127.0.0.1 means "this computer." curl only reaches the bank after
+   you ssh into the server.
+3. COBOL payment_post doesn't change the balance. It only writes the
+   journal (payments.dat), but SWIFT payments do change the balance.
+4. COBOL allows duplicate TXN IDs, so the same payment can be posted
+   (charged) twice.
+5. A 422 error means the JSON is wrong. Check the Curl box in Swagger
+   to see what you really sent.

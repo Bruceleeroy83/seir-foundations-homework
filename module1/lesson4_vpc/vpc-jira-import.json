@@ -1,0 +1,22 @@
+{
+  "project": "SEIR",
+  "region": "us-east-1",
+  "vpc_cidr": "10.183.0.0/16",
+  "epic": "SEIR-1",
+  "tasks": [
+    "SEIR-2",
+    "SEIR-3",
+    "SEIR-4",
+    "SEIR-5",
+    "SEIR-6",
+    "SEIR-7",
+    "SEIR-8",
+    "SEIR-9",
+    "SEIR-10",
+    "SEIR-11",
+    "SEIR-12",
+    "SEIR-13",
+    "SEIR-14",
+    "SEIR-15"
+  ]
+}
