@@ -46,7 +46,7 @@ Region: **eu-west-1** (Ireland) · Time zone: **America/Denver** · Account numb
 |------|------|-------|
 | Maarek SAA — Section 12 (Amazon S3 Introduction) quiz completed | `screenshots/Maarek_Section12_quiz.jpg` | Yes (7/7) |
 | Maarek SAA — Section 13 (Advanced Amazon S3) quiz completed | `screenshots/Maarek_Section13_quiz.jpg` | Yes (9/9) |
-| Udemy — Terraform certification course, Sections 3–4 | `screenshots/Udemy_TFCert_Sections3-4.jpg` | No |
+| Udemy — Terraform certification course, Sections 3–4 | `screenshots/Udemy_TFCert_Sections3-4.jpg` | Yes (Section 3: 10/10, Section 4: 13/13) |
 | Udemy — AWS Terraform course, Section 2 (videos 10–16) and Section 3 | `screenshots/Udemy_AWSTF_Sections2-3.jpg` | Yes |
 | Week 7 — everything, including BAM_7.1–7.7 | `../lesson4_vpc/` (every file in Section 3) | No (only BAM_7.3 still open, waiting for my reviewer) |
 | Terraform prerequisite check — every check passing | `screenshots/tf_prereq_check.jpg` | Yes |
