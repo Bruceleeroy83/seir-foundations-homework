@@ -63,7 +63,7 @@ Region: **eu-west-1** (Ireland) · Time zone: **America/Denver** · Account numb
 | 21 deployments — resource map + plan text for each run | `runs/run01/` … `runs/run21/` | Yes |
 | 21 deployments evidence table (Section 10.5) | in this README | Yes |
 | Notes: 21 runs | `lesson4a_notes.md` | Yes |
-| Terraform interview quiz (12 questions, collaborative — names and sources on every answer) | `terraform_interview_BenTucker.txt` | No |
+| Terraform interview quiz (12 questions, collaborative — names and sources on every answer) | `terraform_interview_BenTucker.txt` | Yes (worked Solo, my spotter wasn't available) |
 | **BAM_8.1** — my own VPC built, checked, and destroyed | `screenshots/BAM_8.1.jpg` | Yes |
 | Notes: My own VPC (BAM_8.1) | `lesson4a_notes.md` | Yes |
 
