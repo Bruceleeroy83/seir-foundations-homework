@@ -50,7 +50,10 @@ All three private IPs sit inside the matching public subnet of my design, and al
 
 | Item | Requirement | Screenshot | Done? |
 |------|-------------|------------|-------|
+| BAM_7.1 | `check_my_vpc.py` checks my 9 subnets → PLAN OK; broke it on purpose (public-b = 10.183.1.0/24) and it printed OVERLAPS, then put it back; notes in `lesson4_notes.md` | [BAM_7.1.jpg](screenshots/BAM_7.1.jpg) | ✅ Yes |
 | BAM_7.2 | Jira plan in `SEIR-Net_BenTucker` (key SNB): 1 epic, 3 stories, 14 tasks, all with story points (23 total); every item listed in `lesson4_notes.md` | [BAM_7.2a.jpg](screenshots/BAM_7.2a.jpg) · [BAM_7.2b.jpg](screenshots/BAM_7.2b.jpg) | ✅ Yes |
+| BAM_7.3 | Change request **SNB-19** (label `change-request`, blocks SNB-5) sent to my reviewer Richie | [BAM_7.3a.jpg](screenshots/BAM_7.3a.jpg) · BAM_7.3b.jpg after approval | 🟡 In progress (waiting for my reviewer) |
 | BAM_7.4 | Private tiers added to my Section 5 VPC; Resource map shows all 9 subnets; deleted afterwards | [BAM_7.4.jpg](screenshots/BAM_7.4.jpg) | ✅ Yes |
+| BAM_7.5 | Teardown ticket **SNB-20** (label `teardown`, due Dec 22, 2026, 1 point): checked every AWS region on 2026-12-21 at 7:50 PM MT (0 non-default VPCs, 0 instances, 0 NAT gateways, 0 Elastic IPs), commented, moved to Done | [BAM_7.5.jpg](screenshots/BAM_7.5.jpg) | ✅ Yes |
 | BAM_7.6 | `vpc_to_jira.py` made epic **SEIR-1** + 14 tasks (SEIR-2…SEIR-15) in `SEIR-NetCode_BenTucker`, run once; keys in `vpc-jira-import.json` | [BAM_7.6.jpg](screenshots/BAM_7.6.jpg) | ✅ Yes |
 | BAM_7.7 | `readme.md` Steps 0–3 on my Mac: AWS CLI v2, caller identity (account hidden), Bash 5.3, `bash -n` → SYNTAX OK. Did **not** run the build | [BAM_7.7.jpg](screenshots/BAM_7.7.jpg) | ✅ Yes |

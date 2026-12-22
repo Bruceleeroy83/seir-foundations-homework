@@ -40,6 +40,7 @@
 | SNB-17 | Task | [Private2] Subnet balerica-private2-b — 10.183.22.0/24 — us-east-1b | 1 |
 | SNB-18 | Task | [Private2] Subnet balerica-private2-c — 10.183.23.0/24 — us-east-1c | 1 |
 | SNB-19 | Task | CR: Build us-east-1 VPC 10.183.0.0/16 | 2 |
+| SNB-20 | Task | Teardown: no lab VPCs left in my AWS account | 1 |
 
 **Space name:** SEIR-Net_BenTucker · **Key:** SNB
 
