@@ -47,9 +47,11 @@
 ## BAM_7.3: Change request
 
 - **My CR:** SNB-19 (`CR: Build us-east-1 VPC 10.183.0.0/16`), label `change-request`, **blocks SNB-5**
-- **Reviewer:** Richie
-- **Richie's question and my answer:** *(after the review)*
-- **The CR I reviewed:** *(Richie's CR key, and the question I asked)*
+- **Reviewer:** T. Hasan Johnson (my spotter Richie was not available, so I asked another classmate)
+- **His question:** My design has six private subnets but no NAT gateway. How would EC2 instances in those private subnets reach the internet to download software or security updates without being publicly accessible?
+- **My answer:** As designed, they can't reach the internet. I left out the NAT gateway on purpose, because this is a short lab and NAT charges by the hour. If the private servers needed updates, I'd put a NAT gateway with an Elastic IP in a public subnet, then add a `0.0.0.0/0` route to it in the private route tables. The servers could then start connections out, but nobody on the internet could start a connection in. I'd also update my cost section, and my rollback to delete the NAT gateway and release the Elastic IP.
+- **Result:** `APPROVED — T. Hasan Johnson — 12/22/2026` (in the SNB-19 comments)
+- **The CR I reviewed:** *(Hasan's CR key, and the question I asked)*
 
 ## BAM_7.6: Plan as code (vpc_to_jira.py)
 
